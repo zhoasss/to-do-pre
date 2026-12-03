@@ -39,3 +39,10 @@ items.forEach((item) => {
   listElement.append(createItem(item));
 });
 
+formElement.addEventListener("submit", (event) => {
+  event.preventDefault();
+  const item = inputElement.value;
+  listElement.prepend(createItem(item));
+  inputElement.value = "";
+});
+
